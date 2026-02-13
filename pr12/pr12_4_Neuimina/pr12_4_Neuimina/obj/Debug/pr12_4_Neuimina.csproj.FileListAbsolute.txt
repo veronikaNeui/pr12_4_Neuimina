@@ -1,0 +1,11 @@
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\pr12_4_Neuimina\pr12_4_Neuimina\obj\Debug\pr12_4_Neuimina.csproj.AssemblyReference.cache
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\pr12_4_Neuimina\pr12_4_Neuimina\obj\Debug\pr12_4_Neuimina.Form1.resources
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\pr12_4_Neuimina\pr12_4_Neuimina\obj\Debug\pr12_4_Neuimina.Properties.Resources.resources
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\pr12_4_Neuimina\pr12_4_Neuimina\obj\Debug\pr12_4_Neuimina.csproj.GenerateResource.cache
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\pr12_4_Neuimina\pr12_4_Neuimina\obj\Debug\pr12_4_Neuimina.csproj.CoreCompileInputs.cache
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\pr12_4_Neuimina\pr12_4_Neuimina\bin\Debug\pr12_4_Neuimina.exe.config
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\pr12_4_Neuimina\pr12_4_Neuimina\bin\Debug\pr12_4_Neuimina.exe
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\pr12_4_Neuimina\pr12_4_Neuimina\bin\Debug\pr12_4_Neuimina.pdb
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\pr12_4_Neuimina\pr12_4_Neuimina\obj\Debug\pr12_4_Neuimina.exe
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\pr12_4_Neuimina\pr12_4_Neuimina\obj\Debug\pr12_4_Neuimina.pdb
+C:\Users\Nika\Desktop\В\основы алг\2_семестр\pr12_4_Neuimina\pr12_4_Neuimina\obj\Debug\pr12_4_Neuimina.exe.config
